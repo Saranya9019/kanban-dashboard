@@ -103,7 +103,7 @@ pipeline {
                     docker run -d \
                       --name ${CONTAINER_NAME} \
                       --restart unless-stopped \
-                      -p ${APP_PORT}:80 \
+                      -p ${APP_PORT}:8080 \
                       ${DOCKERHUB_REPO}:${IMAGE_TAG}
                 '''
 
