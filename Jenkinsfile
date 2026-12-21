@@ -8,7 +8,7 @@ pipeline {
     }
 
     environment {
-        DOCKERHUB_REPO = ' saranyaviswanathan/firstdocker'
+        DOCKERHUB_REPO = 'saranyaviswanathan/firstdocker'
         CONTAINER_NAME = 'Demo-Container'
         APP_PORT = '8081'
     }
@@ -60,7 +60,7 @@ pipeline {
             steps {
                 withCredentials([
                     usernamePassword(
-                        dockerhub-credentials: ' dockerhub-credentials',
+                        credentialsId: 'dockerhub-credentials',
                         usernameVariable: 'DOCKER_USER',
                         passwordVariable: 'DOCKER_PASS'
                     )
